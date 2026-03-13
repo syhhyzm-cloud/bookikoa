@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>在线测速页</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+      color: #fff;
+      padding: 20px;
+    }
+
+    .card {
+      width: min(92vw, 560px);
+      background: rgba(255,255,255,0.08);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 34px;
+    }
+
+    p {
+      margin: 10px 0;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .speed {
+      font-size: 64px;
+      font-weight: bold;
+      margin: 18px 0 8px;
+    }
+
+    .sub {
+      font-size: 14px;
+      opacity: 0.75;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #38bdf8;
+      color: #062033;
+      font-weight: bold;
+      padding: 14px 24px;
+      border-radius: 999px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .tips {
+      margin-top: 22px;
+      font-size: 13px;
+      opacity: 0.72;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>在线测速</h1>
+    <div class="speed">⚡</div>
+    <p>点击下面按钮，开始测速。</p>
+    <p>将跳转到 Cloudflare 官方测速页面。</p>
+
+    <a class="btn" href="https://speed.cloudflare.com/" target="_blank" rel="noopener noreferrer">
+      开始测速
+    </a>
+
+    <div class="tips">
+      支持查看下载、上传、延迟、抖动等网络表现
+    </div>
+  </div>
+</body>
+</html>
